@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netlify Edge Proxy Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      <div class="absolute left-1/2 top-[-10rem] h-80 w-80 -translate-x-1/2 rounded-full bg-cyan-500/20 blur-3xl"></div>
+      <div class="absolute bottom-[-8rem] right-[-4rem] h-72 w-72 rounded-full bg-indigo-500/20 blur-3xl"></div>
+    </div>
+
+    <main class="mx-auto max-w-6xl px-6 py-10 md:py-14">
+      <section class="rounded-3xl border border-slate-800/80 bg-slate-900/65 p-8 shadow-2xl shadow-black/30 backdrop-blur md:p-12">
+        <div class="mb-6 flex flex-wrap items-center gap-3">
+          <span class="rounded-full border border-cyan-400/40 bg-cyan-400/10 px-3 py-1 text-xs font-medium text-cyan-300">
+            Netlify Edge Function Proxy
+          </span>
+          <span class="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">
+            Deploy-ready
+          </span>
+        </div>
+
+        <h1 class="max-w-3xl text-4xl font-semibold tracking-tight text-white md:text-5xl">
+          Beautiful, production-friendly gateway built on Netlify
+        </h1>
+        <p class="mt-5 max-w-3xl text-base leading-7 text-slate-300 md:text-lg">
+          This project uses Netlify Edge Functions to forward every request to your upstream
+          backend with low latency and global reach. Keep one clean frontend domain while routing
+          traffic to your existing services.
+        </p>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-3">
+          <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-5">
+            <p class="text-xs uppercase tracking-wider text-cyan-300">Edge Runtime</p>
+            <h2 class="mt-2 text-lg font-semibold text-white">Global execution</h2>
+            <p class="mt-2 text-sm leading-6 text-slate-300">
+              Run request logic near users, reduce round-trip time, and keep traffic handling close
+              to the edge.
+            </p>
+          </article>
+          <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-5">
+            <p class="text-xs uppercase tracking-wider text-violet-300">CI/CD</p>
+            <h2 class="mt-2 text-lg font-semibold text-white">Git-based deploys</h2>
+            <p class="mt-2 text-sm leading-6 text-slate-300">
+              Connect your repository and Netlify automatically builds and deploys previews for
+              each branch and pull request.
+            </p>
+          </article>
+          <article class="rounded-2xl border border-slate-700 bg-slate-950/70 p-5">
+            <p class="text-xs uppercase tracking-wider text-emerald-300">Operations</p>
+            <h2 class="mt-2 text-lg font-semibold text-white">Secure configuration</h2>
+            <p class="mt-2 text-sm leading-6 text-slate-300">
+              Store secrets as environment variables and separate settings by contexts like
+              production, branch deploys, and previews.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mt-8 grid gap-6 md:grid-cols-2">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-xl font-semibold text-white">Key Netlify features</h3>
+          <ul class="mt-4 space-y-3 text-sm leading-6 text-slate-300">
+            <li>Instant rollbacks and immutable deploys for reliable releases.</li>
+            <li>Deploy previews so every change can be reviewed before production.</li>
+            <li>Edge Functions for custom request/response logic at the CDN layer.</li>
+            <li>Integrated DNS, HTTPS, and domain management in one platform.</li>
+            <li>Analytics and logs to observe traffic, usage, and performance trends.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-xl font-semibold text-white">Project configuration</h3>
+          <div class="mt-4 rounded-xl border border-slate-700 bg-slate-950/80 p-4">
+            <p class="text-xs uppercase tracking-wider text-slate-400">Environment variable</p>
+            <code class="mt-2 block text-sm text-emerald-300">UPSTREAM_SERVICE_ROOT</code>
+            <p class="mt-3 text-sm text-slate-300">
+              Points to your upstream backend base URL for request forwarding.
+            </p>
+          </div>
+          <div class="mt-4 rounded-xl border border-slate-700 bg-slate-950/80 p-4">
+            <p class="text-xs uppercase tracking-wider text-slate-400">Routing strategy</p>
+            <p class="mt-2 text-sm text-slate-300">
+              All routes are mapped to the proxy edge function through
+              <code class="mx-1 text-cyan-300">netlify.toml</code>
+              so requests are consistently relayed.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
